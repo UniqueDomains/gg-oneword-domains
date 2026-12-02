@@ -4,9 +4,9 @@
 
 1,000 real .gg one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [119,702 names on .gg](https://unique.domains/tld/gg); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [122,090 names on .gg](https://unique.domains/tld/gg); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-78,916 one-word .gg names are free to register today. Cheapest first year $51.60 at Spaceship, renewal $51.60 there. 50 .gg sales in the last 12 months, median $599.
+81,190 one-word .gg names are free to register today. Cheapest first year $51.60 at Spaceship, renewal $51.60 there. 49 .gg sales in the last 12 months, median $699.
 
 Live page: [unique.domains/tld/gg](https://unique.domains/tld/gg?utm_source=github&utm_medium=referral&utm_campaign=repo_gg_oneword_domains&utm_content=top_tld_page)
 
@@ -51,7 +51,7 @@ The first 20 rows of the file, in the file's order.
 | flexible.gg    | available | $68.98         | $82.98        | high           | low    | 8      |
 | railbus.gg     | available | $68.98         | $82.98        | high           | low    | 7      |
 | booth.gg       | resell    | —              | —             | high           | low    | 5      |
-| buckhoist.gg   | available | —              | —             | high           | high   | 9      |
+| buckhoist.gg   | available | $51.60         | $51.60        | high           | low    | 9      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 45,449 names in the live list today.
+- The files hold 1,000 rows of the 48,743 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
