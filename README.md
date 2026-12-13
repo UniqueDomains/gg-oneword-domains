@@ -1,14 +1,14 @@
-# 113,014 Available One-Word .gg Domains
+# 116,193 Available One-Word .gg Domains
 
-113,014 one-word .gg names are free to register today. Cheapest first year $51.60 at Spaceship, renewal $51.60 there. 45 .gg sales in the last 12 months, median $1,324.
+116,193 one-word .gg names are free to register today. Cheapest first year $51.60 at Spaceship, renewal $51.60 there. 45 .gg sales in the last 12 months, median $1,324.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/gg?utm_source=github&utm_medium=referral&utm_campaign=repo_gg_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 113,014 names at unique.domains/tld/gg](https://unique.domains/tld/gg?utm_source=github&utm_medium=referral&utm_campaign=repo_gg_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/gg-oneword-domains/raw/main/gg.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/gg-oneword-domains/raw/main/gg.json) • [.com list (9,041 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (61,014 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/gg-oneword-domains/stargazers)
+**[See all 116,193 names at unique.domains/tld/gg](https://unique.domains/tld/gg?utm_source=github&utm_medium=referral&utm_campaign=repo_gg_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/gg-oneword-domains/raw/main/gg.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/gg-oneword-domains/raw/main/gg.json) • [.com list (9,762 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (63,623 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,825)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/gg-oneword-domains/stargazers)
 
 **How many one-word .gg domains are still available?**
 
-113,014 of the 154,382 .gg names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+116,193 of the 157,595 .gg names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .gg domain cost?**
 
@@ -40,11 +40,12 @@ The first 20 names of the file in alphabetical order.
 
 | domain         | status    | purchase_price | renewal_price | demand | length |
 | -------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abash.gg       | available | $51.60         | $51.60        | low    | 5      |
 | abaxially.gg   | available | $51.60         | $51.60        | low    | 9      |
 | abaya.gg       | available | $51.60         | $51.60        | low    | 5      |
 | abearing.gg    | available | $51.60         | $51.60        | low    | 8      |
 | aborigine.gg   | available | $51.60         | $51.60        | low    | 9      |
-| abridge.gg     | available | —              | —             | medium | 7      |
+| abridge.gg     | available | $53.50         | $53.50        | medium | 7      |
 | abthain.gg     | available | $51.60         | $51.60        | low    | 7      |
 | academented.gg | available | $51.60         | $51.60        | low    | 11     |
 | acanthoma.gg   | available | $53.50         | $53.50        | low    | 9      |
@@ -57,7 +58,6 @@ The first 20 names of the file in alphabetical order.
 | achy.gg        | available | $51.60         | $51.60        | low    | 4      |
 | acidity.gg     | available | $51.60         | $51.60        | low    | 7      |
 | actuation.gg   | available | $51.60         | $51.60        | low    | 9      |
-| adenosis.gg    | available | $53.50         | $53.50        | low    | 8      |
 | adesite.gg     | available | $51.60         | $51.60        | low    | 7      |
 | advisedly.gg   | available | $51.60         | $51.60        | low    | 9      |
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 82,800 names in the live list today.
+- The files hold 1,000 rows of the 85,685 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
