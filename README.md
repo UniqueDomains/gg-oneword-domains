@@ -1,14 +1,14 @@
-# 158,968 Available One-Word .gg Domains
+# 163,324 Available One-Word .gg Domains
 
-158,968 one-word .gg names are free to register today. Cheapest first year $51.60 at Spaceship, renewal $51.60 there. 46 .gg sales in the last 12 months, median $1,660.
+163,324 one-word .gg names are free to register today. Cheapest first year $51.60 at Spaceship, renewal $51.60 there. 46 .gg sales in the last 12 months, median $1,660.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/gg?utm_source=github&utm_medium=referral&utm_campaign=repo_gg_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 158,968 names at unique.domains/tld/gg](https://unique.domains/tld/gg?utm_source=github&utm_medium=referral&utm_campaign=repo_gg_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/gg-oneword-domains/raw/main/gg.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/gg-oneword-domains/raw/main/gg.json) • [.com list (21,955 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (98,720 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,691)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/gg-oneword-domains/stargazers)
+**[See all 163,324 names at unique.domains/tld/gg](https://unique.domains/tld/gg?utm_source=github&utm_medium=referral&utm_campaign=repo_gg_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/gg-oneword-domains/raw/main/gg.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/gg-oneword-domains/raw/main/gg.json) • [.com list (23,384 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (102,533 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,268)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/gg-oneword-domains/stargazers)
 
 **How many one-word .gg domains are still available?**
 
-158,968 of the 200,814 .gg names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+163,324 of the 205,196 .gg names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .gg domain cost?**
 
@@ -40,6 +40,7 @@ The first 20 names of the file in alphabetical order.
 
 | domain          | status    | purchase_price | renewal_price | demand | length |
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abandonment.gg  | available | $51.60         | $51.60        | low    | 11     |
 | abash.gg        | available | $51.60         | $51.60        | low    | 5      |
 | abaxially.gg    | available | $51.60         | $51.60        | low    | 9      |
 | abaya.gg        | available | $51.60         | $51.60        | low    | 5      |
@@ -59,7 +60,6 @@ The first 20 names of the file in alphabetical order.
 | africanize.gg   | available | $51.60         | $51.60        | low    | 10     |
 | agarophyte.gg   | available | $68.98         | $82.98        | low    | 10     |
 | agonised.gg     | available | $68.98         | $82.98        | low    | 8      |
-| aiis.gg         | available | $68.98         | $82.98        | low    | 4      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 105,210 names in the live list.
+- The files hold 1,000 rows of the 128,516 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
